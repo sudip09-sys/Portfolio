@@ -38,3 +38,16 @@ The existing `evidence/lighthouse-mobile-scores.jpg` records the **previous desi
 Previous audit: https://pagespeed.web.dev/analysis/https-sudip09-sys-github-io-Portfolio/186f1of5fe?form_factor=mobile
 
 Course submission materials: https://sudip09-sys.github.io/WebProgramming/week10/
+
+## Week 13 Friday · React Router portfolio
+
+- [Live React Router portfolio](https://sudip09-sys.github.io/Portfolio/week13-friday/)
+- [Four practice answers and interactive examples](https://sudip09-sys.github.io/Portfolio/week13-friday/practice/)
+- [Project grid](https://sudip09-sys.github.io/Portfolio/week13-friday/projects/) and [example project detail](https://sudip09-sys.github.io/Portfolio/week13-friday/projects/campus-check-in/)
+- [Controlled Contact form](https://sudip09-sys.github.io/Portfolio/week13-friday/contact/) logs sample details in the browser console.
+
+The React Router v6 app uses a shared layout with active navigation, filterable project cards, URL parameters, back navigation, and a catch-all 404.
+The editable Vite project is in `week13-friday/source/`. From that directory, run `npm ci`, then `npm run dev`. Use the URL Vite prints.
+To rebuild the GitHub Pages version, run `npm run build` and copy the contents of `dist/` into `week13-friday/` and `pages-404.html` to the repository root as `404.html`.
+GitHub Pages serves the generated entry files for known routes; the custom 404 loads the router for unknown Week 13 Friday paths.
+The React app reuses the portfolio portrait at `/Portfolio/assets/portrait.jpg` on the published site.
