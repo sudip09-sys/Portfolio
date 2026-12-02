@@ -1,10 +1,12 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { projects } from './src/data.js';
+import { sampleProducts, reviewPath } from './src/practiceData.js';
 
 const out = 'dist';
 const html = await readFile(join(out, 'index.html'), 'utf8');
-const paths = ['about', 'projects', 'contact', 'practice', 'products/42/reviews/7', 'success',
+const paths = ['about', 'projects', 'contact', 'practice', 'practice/history', 'practice/layout', 'practice/layout/activities', 'practice/layout/settings', 'success',
+  ...sampleProducts.flatMap(product => product.reviews.map(review => reviewPath(product.id, review.id).slice(1))),
   ...projects.map(({id}) => 'projects/' + id)];
 for (const path of paths) {
   const dir = join(out, path);
