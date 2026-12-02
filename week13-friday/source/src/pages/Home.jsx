@@ -23,7 +23,7 @@ export default function Home() {
       <dl className="stats">
         <div><dt>Featured projects</dt><dd>{projects.length}</dd></div>
         <div><dt>Technologies used</dt><dd>{technologies.length}</dd></div>
-        <div><dt>University coding</dt><dd>Since 2026</dd></div>
+        <div><dt>Coding</dt><dd>Since 2022</dd></div>
       </dl>
     </>
   );

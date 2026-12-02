@@ -26,7 +26,7 @@ export default function Projects() {
 
   return <>
     <section className="page-heading">
-      <p className="eyebrow">Selected work</p>
+      <p className="eyebrow">Selected work · Coding since 2022</p>
       <h1>Behind the build<span>.</span></h1>
       <p>Open a project to see what I built, what I learned, and where to try it.</p>
     </section>

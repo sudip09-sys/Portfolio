@@ -9,6 +9,7 @@ export default function About() {
       <h2>Education and work</h2>
       <ul className="timeline">
         <li><strong>Gachon University</strong> · Computer Engineering, 2026–present</li>
+        <li><strong>Coding</strong> · 2022–present</li>
         <li><strong>LumaCreatives</strong> · Video editing and color grading, 2022–present</li>
       </ul>
       <h2>Tools I use</h2>
